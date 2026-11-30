@@ -11,7 +11,7 @@ const COMPANY = {
   descriptor: 'DIGITAL',
   email: 'sympolab@gmail.com',
   whatsapp: '8801XXXXXXXXX', // digits only, include country code
-  github: 'https://github.com/your-company',
+  github: 'https://github.com/Sympolab',
   linkedin: 'https://www.linkedin.com/company/sympolab/home/',
   location: 'Bangladesh · Working worldwide',
 };
