@@ -344,3 +344,25 @@ footer a:hover{color:#245fcb}
 @media(max-width:800px){
   .hero-art:before{background:radial-gradient(circle,#d9e7ff 0%,#e8f0ff 48%,transparent 76%)}
 }
+
+
+/* Increase visibility of the supplied background image */
+body::before{
+  background-image:
+    linear-gradient(110deg,rgba(255,255,255,.68),rgba(255,255,255,.54)),
+    url('./sympolab-background.png');
+  background-repeat:no-repeat;
+  background-position:center,right 7% center;
+  background-size:cover,min(72vw,900px) auto;
+  opacity:.82;
+}
+@media(max-width:680px){
+  body::before{
+    background-image:
+      linear-gradient(110deg,rgba(255,255,255,.70),rgba(255,255,255,.58)),
+      url('./sympolab-background.png');
+    background-position:center,center 38%;
+    background-size:cover,min(112vw,650px) auto;
+    opacity:.78;
+  }
+}
