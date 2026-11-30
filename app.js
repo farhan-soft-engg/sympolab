@@ -50,4 +50,6 @@ const PROJECTS = [
 ];
 
 // Start the application only after its configuration and project data are initialized.
+
+// Start only after COMPANY and PROJECTS have been initialized.
 run(React,useState,createRoot,COMPANY,PROJECTS,ArrowDown,ArrowRight,ArrowUpRight,Asterisk,Braces,Check,ChevronDown,Code2,Layers3,Menu,MessageCircle,MonitorSmartphone,Network,Palette,Send,ShieldCheck,Sparkles,Workflow,X,Zap);
