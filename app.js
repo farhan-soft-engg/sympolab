@@ -12,7 +12,7 @@ const COMPANY = {
   email: 'sympolab@gmail.com',
   whatsapp: '8801XXXXXXXXX', // digits only, include country code
   github: 'https://github.com/your-company',
-  linkedin: 'https://www.linkedin.com/company/your-company',
+  linkedin: 'https://www.linkedin.com/company/sympolab/home/',
   location: 'Bangladesh · Working worldwide',
 };
 
