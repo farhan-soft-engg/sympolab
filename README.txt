@@ -1,7 +1,5 @@
 SYMPOLAB — FLAT GITHUB PAGES UPLOAD
 
-This package has NO folders. Upload every file in this ZIP directly into the ROOT of your GitHub repository.
-
 Files:
 - index.html: website entry point
 - app.js: website application
