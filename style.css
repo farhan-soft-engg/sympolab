@@ -382,3 +382,40 @@ body::before{
   .header { position: sticky; top: 0; }
   .nav { z-index: 1001; }
 }
+
+
+/* Keep the navigation bar fixed and visible on desktop and mobile */
+.header {
+  position: fixed !important;
+  top: 0;
+  left: 0;
+  right: 0;
+  width: 100% !important;
+  max-width: none;
+  height: 86px;
+  margin: 0;
+  padding-left: max(20px, calc((100% - 1280px) / 2));
+  padding-right: max(20px, calc((100% - 1280px) / 2));
+  z-index: 2000;
+  background: rgba(255, 255, 255, .97);
+  -webkit-backdrop-filter: blur(14px);
+  backdrop-filter: blur(14px);
+  box-shadow: 0 2px 14px rgba(23, 32, 51, .08);
+}
+#root {
+  padding-top: 86px;
+}
+@media (max-width: 680px) {
+  .header {
+    height: 70px;
+    padding-left: 20px;
+    padding-right: 20px;
+  }
+  #root {
+    padding-top: 70px;
+  }
+  .nav {
+    top: 70px;
+    z-index: 2001;
+  }
+}
