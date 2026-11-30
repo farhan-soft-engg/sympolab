@@ -1,5 +1,5 @@
 import React, { useState } from 'https://esm.sh/react@18.3.1';
-import { createRoot } from 'https://esm.sh/react-dom@18.3.1/client';
+import { createRoot } from 'https://esm.sh/react-dom@18.3.1/client?external=react';
 import { ArrowDown, ArrowRight, ArrowUpRight, Asterisk, Braces, Check, ChevronDown, Code2, Layers3, Menu, MessageCircle, MonitorSmartphone, Network, Palette, Send, ShieldCheck, Sparkles, Workflow, X, Zap } from 'https://esm.sh/lucide-react@0.468.0';
 const babel = window.Babel;
 if (!babel) throw new Error('Babel could not be loaded. Please check your internet connection and refresh.');
