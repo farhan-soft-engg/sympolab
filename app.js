@@ -9,7 +9,7 @@ const run = new Function('React','useState','createRoot','COMPANY','PROJECTS','A
 const COMPANY = {
   name: 'Sympolab',
   descriptor: 'DIGITAL',
-  email: 'hello@yourcompany.com',
+  email: 'sympolab@gmail.com',
   whatsapp: '8801XXXXXXXXX', // digits only, include country code
   github: 'https://github.com/your-company',
   linkedin: 'https://www.linkedin.com/company/your-company',
