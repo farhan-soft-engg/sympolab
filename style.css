@@ -541,3 +541,14 @@ body::before {
   content: url("./sympolab_logo.jpg");
   object-fit: contain;
 }
+
+
+/* Remove the visible frame around the logo */
+.brand-image,
+.footer-brand-image {
+  border: 0 !important;
+  outline: 0 !important;
+  box-shadow: none !important;
+  border-radius: 0 !important;
+  background: transparent !important;
+}
