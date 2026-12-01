@@ -477,3 +477,11 @@ body::before{
   .nav { gap: 5px; font-size: 8px; }
   .nav-contact { padding: 5px 5px !important; }
 }
+
+
+/* Remove the decorative site-wide background image */
+body::before {
+  content: none !important;
+  display: none !important;
+  background-image: none !important;
+}
