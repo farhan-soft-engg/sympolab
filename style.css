@@ -533,3 +533,11 @@ body::before {
     padding: 11px 16px !important;
   }
 }
+
+
+/* Use the uploaded Sympolab JPG logo in the header and footer */
+.brand-image img,
+.footer-brand-image img {
+  content: url("./sympolab_logo.jpg");
+  object-fit: contain;
+}
