@@ -658,3 +658,7 @@ textarea { min-height: 120px; }
 .cms-custom-card h3{font-family:var(--font-display,'Space Grotesk',sans-serif);font-size:clamp(20px,2vw,26px);margin:10px 0}
 .cms-custom-card h4{font-size:15px;color:var(--muted,#667085);margin:0 0 12px}
 .cms-custom-card p{color:var(--muted,#667085);line-height:1.75;margin:0}
+
+
+/* Keep legacy cached CMS section bundles from showing the removed studio label. */
+.cms-custom-section .section-kicker { display: none !important; }
